@@ -1,2 +1,2 @@
-Клон Медиа Плеера "Шопифай"
+![Mitsubishi A6M Zero](https://www.google.com/search?q=zero+mitsubishi&sca_esv=585006090&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjhiLGcl9yCAxUDAxAIHWP8DZcQ_AUoAXoECAIQAw&biw=1920&bih=922#imgrc=P8GgBqFwjmax0M)Клон Медиа Плеера "Шопифай"
 [[dkmfdkmf/NvnovIVANOV]]
